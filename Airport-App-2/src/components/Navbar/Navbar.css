@@ -1,0 +1,43 @@
+.navbar {
+    background-color: #003366;
+    color: white;
+    padding: 5px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.navbar .logo {
+    width: 90px;
+}
+
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+}
+
+.navbar_menu {
+    list-style-type: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+    gap: 20px;
+}
+
+.navbar_menu li a {
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    transition: color 0.3s ease, border-bottom 0.3s ease;
+}
+
+.navbar_menu li a:hover {
+    color: #66ccff;
+}
+
+
+.navbar_menu li a.active {
+    color: #66ccff;
+    /* border-bottom: 2px solid #66ccff;
+    padding-bottom: 3px; */
+}

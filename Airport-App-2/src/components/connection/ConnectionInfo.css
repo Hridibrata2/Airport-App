@@ -1,0 +1,41 @@
+.connection-card {
+  background-color: #eeefc800;
+  color: rgb(10, 10, 10);
+  width: 270px;
+  border-radius: 10px;
+  padding: 20px;
+  font-family: 'Poppins', sans-serif;
+  border: #222 1px solid;
+  /* box-shadow: 0 0 10px rgba(0, 0, 0, 0.5); */
+}
+
+.connection-card h3 {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 15px;
+  text-align: left;
+}
+
+.info-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 10px;
+}
+
+.label {
+  color: #9ba3af;
+  font-size: 13px;
+  margin: 0;
+}
+
+.value {
+  font-size: 14px;
+  font-weight: 500;
+  margin: 2px 0 10px 0;
+}
+
+.divider {
+  border-bottom: 1px solid #222;
+  margin: 5px 0 10px 0;
+}
